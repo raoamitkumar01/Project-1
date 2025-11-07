@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<head>
+<body>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+
+        body{
+           background-image: linear-gradient(45deg , rgb(224, 61, 61) , rgb(69, 69, 227));
+           width: 100%;
+           background-repeat: no-repeat;
+           height: 726px;
+           
+            
+           
+
+        }
+        .navbar{
+
+            width: 100%;
+            height: 80px;
+            display: flex;
+            justify-content: space-between;
+           padding-left: 30px;
+           background-color: aqua;
+           align-self: center;
+         
+        }
+
+        .navbar img{
+            height: 100%;
+            padding: 0px;
+        }
+        
+
+        .navlinks{
+            text-decoration: none;
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            padding: 30px;
+
+
+
+
+        }
+
+        .navlinks a{
+
+            text-decoration: none;
+            color: black;
+            font-size: 15px;
+
+
+        }
+
+        .nav{
+            width: 70px;
+            height: 30px;
+            border-radius: 10px;
+            padding: 20px;
+
+        }
+
+        .container{
+            height: 400px;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            padding-top: 300px;
+
+           
+            
+            display: flex;
+            flex-direction: column;
+            
+            
+
+
+
+        }  
+
+        
+
+
+
+
+    </style>
+
+
+
+
+
+
+
+</head>
+<body>
+   
+     <nav class="navbar">
+
+          <img src="logo2.jpg" alt="" height="50px"  >
+              
+        <ul class="navlinks">
+            <li><a style="font-size: 20px;" href="index.html">HOME</a></li>
+            <li><a style="font-size: 20px;"  href="index1.html">NOTES</a></li>
+            <li><a style="font-size: 20px;"  href="index2.html">ABOUT US</a></li>
+            <li><a style="font-size: 20px;"  href="index3.html">CONTACT US</a></li>
+            <!-- <button class="nav"> <a href="index10.html"  style="font-size: 13px;">ACCOUNT</a> </button> -->
+
+
+
+
+
+
+        </ul>
+        <div style="padding: 30px;padding-left: 400px;"> <button class="nav" style="display: flex;justify-content: center;align-items: center;"> <a href="index5.html"  style="font-size: 12px;height: 15px; width: 60px; ">SIGNUP</a> </button></div>
+        <div><a  class="nav" href="index4.html">
+                <img  src="account.jpg" alt="" style="height: 70px; padding-top: 20px;">
+             </a></div>
+
+
+
+     </nav>
+    
+     <div> <section  class="container" aria-label="contact form">
+  <h2 style="font-size: 50px;">Contact Me</h2><br>
+  <p style="font-size: 25px;" >Fill out the form below to get in touch with me. I’ll respond as soon as possible!</p><br>
+
+  <form style="font-size: 20px;"
+    action="mailto:yourname@example.com"
+    method="post"
+    enctype="text/plain"
+    autocomplete="on"
+  >
+    <div class="row two">
+      <div style="display: flex; flex-direction: column;">
+        <label  for="name">Name</label>
+        <input type="text" id="name" name="Name" placeholder="Enter your name" required />
+      </div><br>
+
+      <div style="display: flex; flex-direction: column;">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="Email" placeholder="you@example.com" required />
+      </div>
+    </div><br>
+
+    <div class="row two">
+      <div style="display: flex; flex-direction: column;">
+        <label for="phone">Phone (optional)</label>
+        <input type="tel" id="phone" name="Phone" placeholder="+91 98XXXXXXXX" />
+      </div><br>
+
+      <div style="display: flex; flex-direction: column;">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="Subject" placeholder="Project / Question" />
+      </div>
+    </div><br>
+
+    <div style="display: flex; flex-direction: column;">
+      <label for="message">Message</label>
+      <textarea id="message" name="Message" placeholder="Write your message here..." required></textarea>
+    </div><br>
+
+    <div class="actions">
+      <button type="submit" class="submit">Send Message</button>
+      </div><br>
+      <div>
+      <div class="note">Or email directly: <a href="mailto:yourname@example.com">yourname@example.com</a></div>
+    </div>
+  </form>
+</section>
+
+
+</body>
+</html>

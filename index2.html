@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        body{
+            background-image: linear-gradient(rgb(210, 23, 23), rgb(63, 63, 203));
+            /* background-repeat: no-repeat; */
+            height: 100vh;
+        }
+        .navbar{
+
+            width: 100%;
+            height: 80px;
+            display: flex;
+            justify-content: space-between;
+           padding-left: 30px;
+           background-color: aqua;
+           align-self: center;
+         
+        }
+
+        .navbar img{
+            height: 100%;
+            padding: 0px;
+        }
+        
+
+        .navlinks{
+            text-decoration: none;
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            padding: 30px;
+
+
+
+
+        }
+        .container{
+            height: 400px;
+            width: 100%;
+           
+            margin: 0%;
+            padding: 0%;
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            padding-top: 100px;
+
+
+
+        }  
+
+        .navlinks a{
+
+            text-decoration: none;
+            color: black;
+            font-size: 15px;
+
+
+        }
+        .right{
+            flex: 1 1 45%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+            border: 2px dashed #555;
+            border-radius: 15px;
+            color: #aaa;
+        }
+        .left{
+            padding-left: 50px;
+        }
+
+        .nav{
+            width: 70px;
+            height: 30px;
+            border-radius: 10px;
+            padding: 20px;
+
+        }
+        
+
+        
+
+
+
+
+    </style>
+
+
+
+
+
+
+
+</head>
+<body>
+   
+     <nav class="navbar">
+
+          <img src="logo2.jpg" alt="" height="50px"  >
+              
+        <ul class="navlinks">
+            <li><a style="font-size: 20px;"  href="index.html">HOME</a></li>
+            <li><a style="font-size: 20px;" href="index1.html">NOTES</a></li>
+            <li><a style="font-size: 20px;"  href="index2.html">ABOUT US</a></li>
+            <li><a style="font-size: 20px;" href="index3.html">CONTACT US</a></li>
+            <!-- <button class="nav"> <a href="index10.html"  style="font-size: 13px;">ACCOUNT</a> </button> -->
+
+
+
+
+
+
+        </ul>
+        <div style="padding: 30px;padding-left: 400px;"> <button class="nav" style="display: flex;justify-content: center;align-items: center;"> <a href="index5.html"  style="font-size: 12px;height: 15px; width: 60px; ">SIGNUP</a> </button></div>
+        <div><a  class="nav" href="index4.html">
+                <img  src="account.jpg" alt="" style="height: 70px; padding-top: 20px;">
+             </a></div>
+
+
+
+     </nav>
+   
+     <!-- <h1>About Us</h1> -->
+     <div>
+        <section class="container">
+        <div class="left">
+            <h1 style="font-size: 50px;">About Me</h1><br>
+            <p style="font-size: 25px;">Hello! I'm <b>Amit Kumar</b>, a passionate Computer Science Engineering student. 
+                I love exploring web technologies, building creative designs, 
+                and learning new things every day. My goal is to become a f    ull-stack developer 
+                and create websites that combine creativity with functionality.
+            </p><br>
+            <p style="font-size: 25px;">When I’m not coding, I enjoy reading about astronomy and exploring the universe — 
+                both digitally and in my imagination 🌌</p><br>
+                <p style="font-size: 25px;">Beyond coding, I’m someone who loves challenges — whether it’s solving logic problems, 
+        learning a new language, or creating something unique from scratch. I believe that 
+        learning is a lifelong process, and I try to improve myself a little every day.</p><br>
+
+    <p style="font-size: 25px;">In my free time, I love exploring topics related to the <b>universe and astronomy</b>. 
+        The mysteries of stars, galaxies, and space inspire me to dream big and think beyond 
+        limits — which is also how I approach technology and innovation.</p><br>
+        </div>
+
+        <div  class="right">
+            <!-- Add your image here
+            <p>Your Image Here</p>
+            Example: <img src="your-image.jpg" alt="My Photo" style="width:100%; height:100%; border-radius:15px; object-fit:cover;"> -->
+            <img src="study-removebg-preview.png" alt="" height="400px">
+        </div>
+    </section>
+
+     </div>
+    
+</body>
+</html>
